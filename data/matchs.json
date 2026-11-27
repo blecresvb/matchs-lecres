@@ -1,7 +1,7 @@
 {
   "club": "Le Crès Volley-Ball",
   "saison": "2026/2027",
-  "mis_a_jour": "2026-11-20T13:42:29.003Z",
+  "mis_a_jour": "2026-11-27T14:29:52.088Z",
   "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php",
   "erreurs": [],
   "matchs": [
@@ -14,8 +14,8 @@
       "domicile": false,
       "equipe_lecres": "3",
       "adversaire": "ENTENTE CASTRIES VOLLEY BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-1"
     },
     {
       "code": "PFA029",
@@ -26,8 +26,8 @@
       "domicile": true,
       "equipe_lecres": "1",
       "adversaire": "UGS THAU VOLLEY-BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-2"
     },
     {
       "code": "RFA030",
@@ -38,8 +38,8 @@
       "domicile": false,
       "equipe_lecres": "2",
       "adversaire": "VOLLEY BALL DE GIGNAC",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-0"
     },
     {
       "code": "RMB036",
@@ -50,8 +50,8 @@
       "domicile": false,
       "equipe_lecres": "3",
       "adversaire": "UNION SPORTIVE ROUBIANAISE",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "1-3"
     },
     {
       "code": "PMA029",
@@ -62,8 +62,8 @@
       "domicile": true,
       "equipe_lecres": "1",
       "adversaire": "ARAGO DE SETE VOLLEY-BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-0"
     },
     {
       "code": "RMA026",
@@ -74,8 +74,8 @@
       "domicile": true,
       "equipe_lecres": "2",
       "adversaire": "MONTPELLIER CASTELNAU VOLLEY-BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-0"
     },
     {
       "code": "RFB047",
@@ -146,6 +146,78 @@
       "domicile": true,
       "equipe_lecres": "2",
       "adversaire": "BOUSQUET BEDARIEUX V.B.",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "RMB050",
+      "poule": "RMB",
+      "competition": "RÉGIONALE 2 MASCULINE",
+      "date": "2026-12-05",
+      "heure": "17:00",
+      "domicile": false,
+      "equipe_lecres": "3",
+      "adversaire": "MENDE LOZERE VOLLEY-BALL",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "PFA040",
+      "poule": "PFA",
+      "competition": "PRÉNATIONALE FÉMININE",
+      "date": "2026-12-05",
+      "heure": "18:00",
+      "domicile": true,
+      "equipe_lecres": "1",
+      "adversaire": "SAINT-GELY VOLLEY-BALL",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "RFA039",
+      "poule": "RFA",
+      "competition": "RÉGIONALE 1 FÉMININE",
+      "date": "2026-12-05",
+      "heure": "19:30",
+      "domicile": false,
+      "equipe_lecres": "2",
+      "adversaire": "MHSCVB ACADEMY LATTES",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "PMA040",
+      "poule": "PMA",
+      "competition": "PRÉNATIONALE MASCULINE",
+      "date": "2026-12-05",
+      "heure": "21:00",
+      "domicile": true,
+      "equipe_lecres": "1",
+      "adversaire": "AGDE VOLLEY BALL",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "RFB062",
+      "poule": "RFB",
+      "competition": "RÉGIONALE 2 FÉMININE",
+      "date": "2026-12-06",
+      "heure": "11:00",
+      "domicile": false,
+      "equipe_lecres": "3",
+      "adversaire": "ASLJCROIX ARGENT MONTPELLIER",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "RMA037",
+      "poule": "RMA",
+      "competition": "RÉGIONALE 1 MASCULINE",
+      "date": "2026-12-06",
+      "heure": "14:00",
+      "domicile": true,
+      "equipe_lecres": "2",
+      "adversaire": "VOLLEY BALL ST ESTEVE",
       "joue": false,
       "score": null
     }
