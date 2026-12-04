@@ -1,82 +1,10 @@
 {
   "club": "Le Crès Volley-Ball",
   "saison": "2026/2027",
-  "mis_a_jour": "2026-11-27T14:29:52.088Z",
+  "mis_a_jour": "2026-12-04T13:58:21.548Z",
   "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php",
   "erreurs": [],
   "matchs": [
-    {
-      "code": "RFB045",
-      "poule": "RFB",
-      "competition": "RÉGIONALE 2 FÉMININE",
-      "date": "2026-11-21",
-      "heure": "17:00",
-      "domicile": false,
-      "equipe_lecres": "3",
-      "adversaire": "ENTENTE CASTRIES VOLLEY BALL",
-      "joue": true,
-      "score": "3-1"
-    },
-    {
-      "code": "PFA029",
-      "poule": "PFA",
-      "competition": "PRÉNATIONALE FÉMININE",
-      "date": "2026-11-21",
-      "heure": "18:00",
-      "domicile": true,
-      "equipe_lecres": "1",
-      "adversaire": "UGS THAU VOLLEY-BALL",
-      "joue": true,
-      "score": "3-2"
-    },
-    {
-      "code": "RFA030",
-      "poule": "RFA",
-      "competition": "RÉGIONALE 1 FÉMININE",
-      "date": "2026-11-21",
-      "heure": "18:00",
-      "domicile": false,
-      "equipe_lecres": "2",
-      "adversaire": "VOLLEY BALL DE GIGNAC",
-      "joue": true,
-      "score": "3-0"
-    },
-    {
-      "code": "RMB036",
-      "poule": "RMB",
-      "competition": "RÉGIONALE 2 MASCULINE",
-      "date": "2026-11-21",
-      "heure": "18:00",
-      "domicile": false,
-      "equipe_lecres": "3",
-      "adversaire": "UNION SPORTIVE ROUBIANAISE",
-      "joue": true,
-      "score": "1-3"
-    },
-    {
-      "code": "PMA029",
-      "poule": "PMA",
-      "competition": "PRÉNATIONALE MASCULINE",
-      "date": "2026-11-21",
-      "heure": "21:00",
-      "domicile": true,
-      "equipe_lecres": "1",
-      "adversaire": "ARAGO DE SETE VOLLEY-BALL",
-      "joue": true,
-      "score": "3-0"
-    },
-    {
-      "code": "RMA026",
-      "poule": "RMA",
-      "competition": "RÉGIONALE 1 MASCULINE",
-      "date": "2026-11-22",
-      "heure": "14:00",
-      "domicile": true,
-      "equipe_lecres": "2",
-      "adversaire": "MONTPELLIER CASTELNAU VOLLEY-BALL",
-      "joue": true,
-      "score": "3-0"
-    },
     {
       "code": "RFB047",
       "poule": "RFB",
@@ -86,8 +14,8 @@
       "domicile": true,
       "equipe_lecres": "3",
       "adversaire": "MONTPELLIER CASTELNAU VOLLEY-BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "0-3"
     },
     {
       "code": "RMA035",
@@ -98,8 +26,8 @@
       "domicile": false,
       "equipe_lecres": "2",
       "adversaire": "PERPIGNAN ROUSSILLON V.B",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-1"
     },
     {
       "code": "PMA032",
@@ -110,8 +38,8 @@
       "domicile": false,
       "equipe_lecres": "1",
       "adversaire": "VBC CLERMONTAIS",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-1"
     },
     {
       "code": "RMB043",
@@ -122,8 +50,8 @@
       "domicile": true,
       "equipe_lecres": "3",
       "adversaire": "ENTENTE CASTRIES VOLLEY BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "2-3"
     },
     {
       "code": "PFA032",
@@ -134,8 +62,8 @@
       "domicile": false,
       "equipe_lecres": "1",
       "adversaire": "AGDE VOLLEY BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "0-3"
     },
     {
       "code": "RFA032",
@@ -146,8 +74,8 @@
       "domicile": true,
       "equipe_lecres": "2",
       "adversaire": "BOUSQUET BEDARIEUX V.B.",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "2-3"
     },
     {
       "code": "RMB050",
@@ -218,6 +146,30 @@
       "domicile": true,
       "equipe_lecres": "2",
       "adversaire": "VOLLEY BALL ST ESTEVE",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "PFA018",
+      "poule": "PFA",
+      "competition": "PRÉNATIONALE FÉMININE",
+      "date": "2026-12-12",
+      "heure": "18:00",
+      "domicile": true,
+      "equipe_lecres": "1",
+      "adversaire": "BEZIERS VOLLEY",
+      "joue": false,
+      "score": null
+    },
+    {
+      "code": "RMA017",
+      "poule": "RMA",
+      "competition": "RÉGIONALE 1 MASCULINE",
+      "date": "2026-12-12",
+      "heure": "20:30",
+      "domicile": false,
+      "equipe_lecres": "2",
+      "adversaire": "ASBAM MONTPELLIER",
       "joue": false,
       "score": null
     }
