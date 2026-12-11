@@ -1,82 +1,10 @@
 {
   "club": "Le Crès Volley-Ball",
   "saison": "2026/2027",
-  "mis_a_jour": "2026-12-04T13:58:21.548Z",
+  "mis_a_jour": "2026-12-11T21:32:57.225Z",
   "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php",
   "erreurs": [],
   "matchs": [
-    {
-      "code": "RFB047",
-      "poule": "RFB",
-      "competition": "RÉGIONALE 2 FÉMININE",
-      "date": "2026-11-28",
-      "heure": "18:00",
-      "domicile": true,
-      "equipe_lecres": "3",
-      "adversaire": "MONTPELLIER CASTELNAU VOLLEY-BALL",
-      "joue": true,
-      "score": "0-3"
-    },
-    {
-      "code": "RMA035",
-      "poule": "RMA",
-      "competition": "RÉGIONALE 1 MASCULINE",
-      "date": "2026-11-28",
-      "heure": "20:00",
-      "domicile": false,
-      "equipe_lecres": "2",
-      "adversaire": "PERPIGNAN ROUSSILLON V.B",
-      "joue": true,
-      "score": "3-1"
-    },
-    {
-      "code": "PMA032",
-      "poule": "PMA",
-      "competition": "PRÉNATIONALE MASCULINE",
-      "date": "2026-11-28",
-      "heure": "20:30",
-      "domicile": false,
-      "equipe_lecres": "1",
-      "adversaire": "VBC CLERMONTAIS",
-      "joue": true,
-      "score": "3-1"
-    },
-    {
-      "code": "RMB043",
-      "poule": "RMB",
-      "competition": "RÉGIONALE 2 MASCULINE",
-      "date": "2026-11-28",
-      "heure": "21:00",
-      "domicile": true,
-      "equipe_lecres": "3",
-      "adversaire": "ENTENTE CASTRIES VOLLEY BALL",
-      "joue": true,
-      "score": "2-3"
-    },
-    {
-      "code": "PFA032",
-      "poule": "PFA",
-      "competition": "PRÉNATIONALE FÉMININE",
-      "date": "2026-11-29",
-      "heure": "13:30",
-      "domicile": false,
-      "equipe_lecres": "1",
-      "adversaire": "AGDE VOLLEY BALL",
-      "joue": true,
-      "score": "0-3"
-    },
-    {
-      "code": "RFA032",
-      "poule": "RFA",
-      "competition": "RÉGIONALE 1 FÉMININE",
-      "date": "2026-11-29",
-      "heure": "14:00",
-      "domicile": true,
-      "equipe_lecres": "2",
-      "adversaire": "BOUSQUET BEDARIEUX V.B.",
-      "joue": true,
-      "score": "2-3"
-    },
     {
       "code": "RMB050",
       "poule": "RMB",
@@ -86,8 +14,8 @@
       "domicile": false,
       "equipe_lecres": "3",
       "adversaire": "MENDE LOZERE VOLLEY-BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "0-3"
     },
     {
       "code": "PFA040",
@@ -98,8 +26,8 @@
       "domicile": true,
       "equipe_lecres": "1",
       "adversaire": "SAINT-GELY VOLLEY-BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-0"
     },
     {
       "code": "RFA039",
@@ -110,8 +38,8 @@
       "domicile": false,
       "equipe_lecres": "2",
       "adversaire": "MHSCVB ACADEMY LATTES",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-0"
     },
     {
       "code": "PMA040",
@@ -122,8 +50,8 @@
       "domicile": true,
       "equipe_lecres": "1",
       "adversaire": "AGDE VOLLEY BALL",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "2-3"
     },
     {
       "code": "RFB062",
@@ -134,8 +62,8 @@
       "domicile": false,
       "equipe_lecres": "3",
       "adversaire": "ASLJCROIX ARGENT MONTPELLIER",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-0"
     },
     {
       "code": "RMA037",
@@ -146,8 +74,8 @@
       "domicile": true,
       "equipe_lecres": "2",
       "adversaire": "VOLLEY BALL ST ESTEVE",
-      "joue": false,
-      "score": null
+      "joue": true,
+      "score": "3-0"
     },
     {
       "code": "PFA018",
